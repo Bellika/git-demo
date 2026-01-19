@@ -1,1 +1,2 @@
 #logout function
+name = 'bellika'
