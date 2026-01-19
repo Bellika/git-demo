@@ -1,2 +1,2 @@
-#logout function
-name = 'bellika'
+#asd
+name = 'markus'
